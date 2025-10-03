@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ملف إنجازي - دعاء طارق</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            direction: rtl;
+            text-align: center;
+            color: #fff;
+            background: url("صورتي .jpg") no-repeat center center/cover;
+            /* ← غيّري اسم الصورة حسب اسم الخلفية */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        /* طبقة شفافة فوق الخلفية */
+        
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 0;
+        }
+        
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #00e0ff;
+        }
+        
+        p {
+            font-size: 1.2rem;
+            line-height: 2;
+            margin-bottom: 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: #00e0ff;
+            color: #000;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        .btn:hover {
+            background: #00b4cc;
+            transform: translateY(-3px);
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>مرحبًا بكم في ملف إنجازي</h1>
+        <p>
+            أنا الطالبة <strong>دعاء طارق</strong> من تخصص <strong>تكنولوجيا المعلومات</strong> في
+            <strong>مدرسة زبيدة بنت الحارث الثانوية للبنات</strong>، وقد كانت تجربتي مع نظام <strong>BTEC</strong> الجديد في هذا التخصص تجربة مميزة ومليئة بالتحديات. في البداية، واجهت بعض الصعوبات في طريقة التعلم الجديدة التي تعتمد بشكل كبير على المشاريع
+            العملية، والبحث، والعمل الجماعي بدلًا من الحفظ التقليدي، لكن مع الوقت تمكنت من تطوير مهاراتي التقنية والتحليلية وتعلّمت كيفية حل المشكلات بطريقة إبداعية وتطبيق المعرفة في مواقف واقعية.
+            <br><br> هذا النظام لم يوسّع فقط مداركي في مجال تكنولوجيا المعلومات، بل جعلني أكثر استعدادًا لسوق العمل وقدرة على التعامل مع التطورات التقنية الحديثة. أما عن مستقبلي، فأطمح إلى مواصلة دراستي في هذا المجال والعمل في وظائف تقنية متقدمة مثل تحليل
+            البيانات، الأمن السيبراني، أو تطوير البرمجيات، وأنا واثقة أن ما اكتسبته من مهارات ومعرفة من خلال نظام <strong>BTEC</strong> سيكون الأساس القوي الذي أبني عليه طموحاتي المستقبلية.
+        </p>
+
+        <a href="achievements.html" class="btn">📁 عرض إنجازاتي</a>
+    </div>
+
+</body>
+
+</html>
